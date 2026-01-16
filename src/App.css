@@ -1,38 +1,83 @@
-.App {
+body {
+  background-color: #f4f6f8;
+}
+
+.lms-container {
+  max-width: 900px;
+  margin: 30px auto;
+  background:white;
+  padding: 20px;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
   text-align: center;
+  color: #010911;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.description {
+  text-align: center;
+  color: #555;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.course-info {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-around;
+  background: #eef5f77e;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+.lesson-list {
+  width: 35%;
+}
+
+.lesson-item {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f1f1f1;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.lesson-item:hover {
+  background: #dbe9ff;
+}
+
+.lesson-item.active {
+  background: #4a90e2;
   color: white;
+  font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+.lesson-details {
+  width: 65%;
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 6px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.lesson-details button {
+  background: #2ecc71;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.lesson-details button:hover {
+  background: #27ae60;
+}
+
+.select-text {
+  color: #777;
+  font-style: italic;
 }
